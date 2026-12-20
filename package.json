@@ -1,0 +1,16 @@
+{
+  "name": "nexus-grav-ios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicativo iOS da NEXUS GRAV",
+  "scripts": {
+    "build": "echo Build concluido"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}
