@@ -1,0 +1,9 @@
+{
+  "appId": "com.nexusgrav.app",
+  "appName": "NEXUS GRAV",
+  "webDir": "www",
+  "server": {
+    "url": "https://nexus-grav.kleap.io",
+    "cleartext": false
+  }
+}
